@@ -19,7 +19,7 @@ addons:
       **Ctrl+Alt+N**.
 
       '
-    api_version: 19
+    api_version: 25
     depends: []
     author:
       name: Samuel Abels
@@ -35,9 +35,11 @@ addons:
       - '27607776'
     repository: https://github.com/barebaric/rayforge-addon-deepnest
     screenshots:
-    - https://raw.githubusercontent.com/barebaric/rayforge-addon-deepnest/v1.6.0/media/screenshot.webp
-    latest_stable: v1.6.0
+    - https://raw.githubusercontent.com/barebaric/rayforge-addon-deepnest/v1.7.0/media/screenshot.webp
+    latest_stable: v1.7.0
     versions:
+    - version: v1.7.0
+      api_version: 25
     - version: v1.6.0
       api_version: 19
     - version: v1.5.1
