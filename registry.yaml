@@ -194,7 +194,7 @@ addons:
       - Identifies the outlines of physical stock\n- Generates correctly positioned\
       \ stock items with the right shape\n  and size\n\nRequires a configured and\
       \ calibrated camera. Open it via\n**Tools - Detect Stock from Camera**.\n"
-    api_version: 25
+    api_version: 27
     depends: []
     author:
       name: Samuel Abels
@@ -210,9 +210,11 @@ addons:
       - '27607776'
     repository: https://github.com/barebaric/rayforge-addon-smart-stock
     screenshots:
-    - https://raw.githubusercontent.com/barebaric/rayforge-addon-smart-stock/v1.6.0/screenshots/screenshot.png
-    latest_stable: v1.6.0
+    - https://raw.githubusercontent.com/barebaric/rayforge-addon-smart-stock/v1.6.1/screenshots/screenshot.png
+    latest_stable: v1.6.1
     versions:
+    - version: v1.6.1
+      api_version: 27
     - version: v1.6.0
       api_version: 25
     - version: v1.5.1
