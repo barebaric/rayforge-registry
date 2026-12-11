@@ -146,7 +146,7 @@ addons:
       \ green on a black background, with the\n  axis extent frame and work origin\n\
       - Updates in real time as you edit the canvas\n- Fullscreen mode for a clean\
       \ projection\n\nOpen it via **View - Show Projector Dialog**.\n"
-    api_version: 25
+    api_version: 27
     depends: []
     author:
       name: Rayforge Team
@@ -155,9 +155,11 @@ addons:
       name: MIT
     repository: https://github.com/barebaric/rayforge-addon-projector
     screenshots:
-    - https://raw.githubusercontent.com/barebaric/rayforge-addon-projector/v1.7.0/screenshots/screenshot.webp
-    latest_stable: v1.7.0
+    - https://raw.githubusercontent.com/barebaric/rayforge-addon-projector/v1.7.1/screenshots/screenshot.webp
+    latest_stable: v1.7.1
     versions:
+    - version: v1.7.1
+      api_version: 27
     - version: v1.7.0
       api_version: 25
     - version: v1.6.0
