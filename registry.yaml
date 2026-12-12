@@ -210,9 +210,11 @@ addons:
       - '27607776'
     repository: https://github.com/barebaric/rayforge-addon-smart-stock
     screenshots:
-    - https://raw.githubusercontent.com/barebaric/rayforge-addon-smart-stock/v1.6.1/screenshots/screenshot.png
-    latest_stable: v1.6.1
+    - https://raw.githubusercontent.com/barebaric/rayforge-addon-smart-stock/v1.6.2/screenshots/screenshot.png
+    latest_stable: v1.6.2
     versions:
+    - version: v1.6.2
+      api_version: 27
     - version: v1.6.1
       api_version: 27
     - version: v1.6.0
